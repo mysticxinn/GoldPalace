@@ -1,6 +1,5 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
-import hero from "@/assets/hero-ouro.webp.asset.json";
 import { BUY_LINK, SELL_LINK } from "@/lib/contact";
 import { CtaLink } from "./CtaLink";
 import { EASE, MaskedWords } from "./motion";
@@ -18,7 +17,7 @@ export function Hero() {
     <section id="topo" ref={ref} className="relative flex min-h-svh items-end overflow-hidden lg:items-center">
       <motion.div style={{ y: imageY }} className="absolute inset-0">
         <motion.img
-          src={hero.url}
+          src="/hero-ouro.webp"
           alt="Barras e moedas de ouro sobre pedra negra polida"
           fetchPriority="high"
           decoding="async"

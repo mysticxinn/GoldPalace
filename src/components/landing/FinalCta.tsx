@@ -1,6 +1,5 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
-import texture from "@/assets/textura-ouro.webp.asset.json";
 import { BUY_LINK, SELL_LINK } from "@/lib/contact";
 import { CtaLink } from "./CtaLink";
 import { MaskedWords, Reveal } from "./motion";
@@ -13,7 +12,7 @@ export function FinalCta() {
   return (
     <section id="contato" ref={ref} className="relative scroll-mt-20 overflow-hidden border-t border-border">
       <motion.img
-        src={texture.url}
+        src="/textura-ouro.webp"
         alt=""
         loading="lazy"
         decoding="async"

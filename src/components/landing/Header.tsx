@@ -1,6 +1,5 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
-import logo from "@/assets/logo-gp.png.asset.json";
 import { WHATSAPP_LINK } from "@/lib/contact";
 import { cn } from "@/lib/utils";
 import { WhatsAppIcon } from "./icons";
@@ -48,7 +47,7 @@ export function Header() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
           <a href="#topo" className="flex min-w-0 items-center gap-3" onClick={() => setOpen(false)}>
             <img
-              src={logo.url}
+              src="/logo-gp.png"
               alt="GP Compro Ouro — Gold Palace"
               width={48}
               height={48}

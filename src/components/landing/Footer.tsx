@@ -1,5 +1,4 @@
 import { MapPin } from "lucide-react";
-import logo from "@/assets/logo-gp.png.asset.json";
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL, LOCATION, PHONE_DISPLAY, WHATSAPP_LINK } from "@/lib/contact";
 import { InstagramIcon, WhatsAppIcon } from "./icons";
 
@@ -9,7 +8,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-5 py-14 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex items-center gap-4">
           <img
-            src={logo.url}
+            src="/logo-gp.png"
             alt="GP Compro Ouro — Gold Palace"
             width={72}
             height={72}

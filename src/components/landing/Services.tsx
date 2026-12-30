@@ -1,5 +1,3 @@
-import sellImage from "@/assets/avaliacao-ouro.webp.asset.json";
-import buyImage from "@/assets/joias-prata-ouro.webp.asset.json";
 import { CtaLink } from "./CtaLink";
 import { MaskedWords, ParallaxImage, Reveal } from "./motion";
 
@@ -11,7 +9,7 @@ const services = [
     text: "Tem ouro ou prata parados em casa? Conte sobre a sua peça e solicite uma avaliação cuidadosa, explicada passo a passo.",
     cta: "Avaliar meu ouro",
     href: "#simulador",
-    image: sellImage.url,
+    image: "/avaliacao-ouro.webp",
     alt: "Avaliação de uma corrente e anéis de ouro com lupa de joalheiro",
   },
   {
@@ -21,7 +19,7 @@ const services = [
     text: "Procurando ouro ou prata para adquirir? Consulte os produtos disponíveis no momento e receba atendimento direto para escolher com segurança.",
     cta: "Consultar produtos",
     href: "#vitrine",
-    image: buyImage.url,
+    image: "/joias-prata-ouro.webp",
     alt: "Barras de prata, correntes e anéis de ouro e prata sobre ardósia",
   },
 ] as const;
