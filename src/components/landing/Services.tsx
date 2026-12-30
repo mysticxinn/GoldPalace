@@ -1,6 +1,5 @@
 import sellImage from "@/assets/avaliacao-ouro.webp.asset.json";
 import buyImage from "@/assets/joias-prata-ouro.webp.asset.json";
-import { BUY_LINK, SELL_LINK } from "@/lib/contact";
 import { CtaLink } from "./CtaLink";
 import { MaskedWords, ParallaxImage, Reveal } from "./motion";
 
@@ -9,9 +8,9 @@ const services = [
     number: "01",
     tag: "Para quem quer vender",
     title: "Compramos ouro e prata",
-    text: "Tem ouro ou prata parados em casa? Fale com a GP, apresente suas peças e solicite uma avaliação cuidadosa, explicada passo a passo.",
-    cta: "Solicitar avaliação",
-    href: SELL_LINK,
+    text: "Tem ouro ou prata parados em casa? Conte sobre a sua peça e solicite uma avaliação cuidadosa, explicada passo a passo.",
+    cta: "Avaliar meu ouro",
+    href: "#simulador",
     image: sellImage.url,
     alt: "Avaliação de uma corrente e anéis de ouro com lupa de joalheiro",
   },
@@ -21,7 +20,7 @@ const services = [
     title: "Vendemos ouro e prata",
     text: "Procurando ouro ou prata para adquirir? Consulte os produtos disponíveis no momento e receba atendimento direto para escolher com segurança.",
     cta: "Consultar produtos",
-    href: BUY_LINK,
+    href: "#vitrine",
     image: buyImage.url,
     alt: "Barras de prata, correntes e anéis de ouro e prata sobre ardósia",
   },

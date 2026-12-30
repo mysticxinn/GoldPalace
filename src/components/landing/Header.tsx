@@ -8,7 +8,8 @@ import { EASE } from "./motion";
 
 const links = [
   { href: "#servicos", label: "Serviços" },
-  { href: "#diferenciais", label: "Diferenciais" },
+  { href: "#simulador", label: "Avaliação" },
+  { href: "#vitrine", label: "Vitrine" },
   { href: "#como-funciona", label: "Como funciona" },
   { href: "#contato", label: "Contato" },
 ];
@@ -68,13 +69,11 @@ export function Header() {
 
           <div className="flex shrink-0 items-center gap-3">
             <a
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden items-center gap-2 rounded-full border border-primary/45 px-5 py-2.5 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-foreground transition-all duration-500 hover:border-primary hover:bg-primary hover:text-primary-foreground active:scale-[0.97] sm:inline-flex"
+              href="#simulador"
+              onClick={() => setOpen(false)}
+              className="hidden items-center rounded-full bg-(image:--gradient-gold) px-5 py-2.5 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-primary-foreground shadow-(--shadow-gold) transition-all duration-500 hover:-translate-y-0.5 hover:shadow-(--shadow-gold-strong) active:scale-[0.97] sm:inline-flex"
             >
-              <WhatsAppIcon className="size-4" />
-              WhatsApp
+              Avaliar meu ouro
             </a>
             <button
               type="button"
@@ -119,7 +118,7 @@ export function Header() {
                     initial={{ y: "110%" }}
                     animate={{ y: 0 }}
                     transition={{ duration: 0.8, ease: EASE, delay: 0.2 + i * 0.08 }}
-                    className="block py-2 font-display text-5xl text-foreground"
+                    className="block py-2 font-display text-[2.6rem] leading-tight text-foreground"
                   >
                     {link.label}
                   </motion.a>

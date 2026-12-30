@@ -5,8 +5,11 @@ import { FinalCta } from "@/components/landing/FinalCta";
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
 import { Hero } from "@/components/landing/Hero";
+import { IdleGold } from "@/components/landing/IdleGold";
 import { HowItWorks } from "@/components/landing/HowItWorks";
 import { Intro } from "@/components/landing/Intro";
+import { Showcase } from "@/components/landing/Showcase";
+import { Simulator } from "@/components/landing/Simulator";
 import { Services } from "@/components/landing/Services";
 import { WhatsAppFloat } from "@/components/landing/WhatsAppFloat";
 import { INSTAGRAM_URL, WHATSAPP_NUMBER } from "@/lib/contact";
@@ -60,6 +63,9 @@ function Index() {
       <main>
         <Hero />
         <Services />
+        <IdleGold />
+        <Simulator />
+        <Showcase />
         <Differentials />
         <HowItWorks />
         <FinalCta />

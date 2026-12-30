@@ -23,11 +23,12 @@ export function CtaLink({
   variant?: keyof typeof variants;
   className?: string;
 }) {
+  // In-page anchors stay in the same tab; WhatsApp opens in a new one.
+  const external = !href.startsWith("#");
   return (
     <a
       href={href}
-      target="_blank"
-      rel="noopener noreferrer"
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={cn(base, variants[variant], className)}
     >
       <span
