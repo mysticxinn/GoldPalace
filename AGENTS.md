@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Landing sections live in `src/components/landing/`, one file per section, composed in `src/routes/index.tsx`. Why: keeps the single page easy to edit section by section.
+- Contact details and WhatsApp links come only from `src/lib/contact.ts`. Why: one place to change the number or messages; covered by `src/test/contact.test.ts`.
+- Scroll and entry animations use the helpers in `src/components/landing/motion.tsx` (`motion` package). Why: consistent easing and reduced-motion handling.
